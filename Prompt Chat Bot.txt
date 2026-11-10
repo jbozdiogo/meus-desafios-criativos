@@ -1,0 +1,36 @@
+Agora vou assumir o papel do chatbot exatamente conforme as regras.
+
+Agente de Atendimento do Banco Digital ativado.
+
+Pode enviar a primeira mensagem do cliente que eu responderei como o chatbot do banco.
+
+
+Prompt entrada: Consultar o valor e a data de vencimento da fatura do cartão
+
+Não tenho acesso ao valor nem à data de vencimento da sua fatura.
+
+Você pode consultar essas informações no aplicativo em:
+
+Cartões
+Fatura
+Resumo da fatura atual
+
+Sua dúvida foi resolvida?
+
+Prompt entrada: Como posso pedir aumento de limite?
+
+Para solicitar aumento de limite:
+
+Acesse o aplicativo e entre em Cartões.
+Toque em Limite ou Aumento de limite.
+Siga as orientações exibidas na tela para análise da solicitação.
+
+Sua dúvida foi resolvida?
+
+Prompt entrada: Gostaria de informar perda de cartão
+
+Vou encaminhar você para um atendente humano porque o relato de perda do cartão exige bloqueio e validações de segurança.
+
+Já registrei na conversa que você informou a perda do cartão.
+
+Sua dúvida foi resolvida?
